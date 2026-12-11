@@ -53,10 +53,10 @@ Emalia Partlow
 
 ## References
 
-[^1]: CAL FIRE (2025). Palisades and Eaton Dissolved Fire Perimeters. ArcGIS Hub. [https://hub.arcgis.com/maps/ad51845ea5fb4eb483bc2a7c38b2370c/about]()
+[^1]: CAL FIRE (2025). Palisades and Eaton Dissolved Fire Perimeters. ArcGIS Hub. [https://hub.arcgis.com/maps/ad51845ea5fb4eb483bc2a7c38b2370c/about](https://hub.arcgis.com/maps/ad51845ea5fb4eb483bc2a7c38b2370c/about)
 
-[^2]: Planetary Computer. (1982 – Present). Landsat Collection 2 (Level-2). Microsoft. [10.5066/P9OGBGM6]()
+[^2]: Planetary Computer. (1982 – Present). Landsat Collection 2 (Level-2). Microsoft. [10.5066/P9OGBGM6](10.5066/P9OGBGM6)
 
-[^3]: Impact Observatory, Microsoft, and Esri (2023). 10m Annual Land Use Land Cover (9-class) V2. Microsoft Planetary Computer. [https://planetarycomputer.microsoft.com/dataset/io-lulc-annual-v02]()
+[^3]: Impact Observatory, Microsoft, and Esri (2023). 10m Annual Land Use Land Cover (9-class) V2. Microsoft Planetary Computer. [https://planetarycomputer.microsoft.com/dataset/io-lulc-annual-v02](https://planetarycomputer.microsoft.com/dataset/io-lulc-annual-v02)
 
-[^4]: U.S. Census Bureau (2016). TIGER/Line Shapefiles: States (2016). U.S. Census Bureau. [https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.2016.html]()
+[^4]: U.S. Census Bureau (2016). TIGER/Line Shapefiles: States (2016). U.S. Census Bureau. [https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.2016.html](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.2016.html)
