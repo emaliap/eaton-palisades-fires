@@ -1,6 +1,7 @@
 # Eaton and Palisades Fires: Burn Scar and Land Cover Analysis
 
 ![Palisades fire (Photo by Rolling Stone)](fire.jpeg)
+*Palisades fire (Photo by Rolling Stone)*
 
 ## Repository purpose
 
